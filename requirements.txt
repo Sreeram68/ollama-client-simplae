@@ -1,0 +1,6 @@
+# Core library for Ollama communication
+ollama>=0.4.0
+
+# Optional: Popular libraries often used with Ollama
+requests>=2.31.0
+python-dotenv>=1.0.1
